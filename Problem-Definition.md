@@ -1,6 +1,6 @@
 ## NEED STATEMENT   
 Create an Automatic Stamping Machine which will help in stamping the information on the packed products.
-1.1 Question Answers
+## 1.1 Question and Answers
 |Sl.no| Question | Answer | Objective/Constraint/Function|
 |_____|__________|________|______________________________|
 |1| What must be the budget for the machine | Rs. 4000| Constraint|
