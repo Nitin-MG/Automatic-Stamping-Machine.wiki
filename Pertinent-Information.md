@@ -1,1 +1,3 @@
-Welcome to the Automatic-Stamping-Machine wiki!
+AUTOMATIC STAMPING MACHINE
+Abstract: Stamping Machine is one of the principle machines in stamping industry & printing industry. It is mainly used as the name indicates to stamp the logo or any other symbols. stamping mechanism of paper useful in many kinds of organization like Universities, Government offices, Post offices, Banks, Colleges etc. The feed of the paper will be accomplished using a roller mechanism and the stamping will be done by incorporating a simple link mechanism. By using Geneva mechanism and simple crank mechanism we can easily simplify the structure.
+Key words: Stamping, Geneva, Symbols, Roller, Crank
