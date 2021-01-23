@@ -1,5 +1,5 @@
 ## NEED STATEMENT   
-Create an Automatic Stamping Machine which will help in stamping the information on the packed products.
+Create an Automatic Stamping Machine which will help in stamping the information on the packed products/papers.
 ## 1.1) Question and Answers
 |Sl.no| Question | Answer | Objective/Constraint/Function|
 |________|______________________________|
